@@ -1,0 +1,80 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://ksiealphonse5-oss.github.io/Service-BF-/
+Subject: Services BF
+Date: Mon, 21 Dec 2026 22:12:46 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--R2OOXyhMMfc1paLyD2cX6k6F4V0xF3t12smAICjdrW----"
+
+
+------MultipartBoundary--R2OOXyhMMfc1paLyD2cX6k6F4V0xF3t12smAICjdrW----
+Content-Type: text/html
+Content-ID: <frame-E9DEC28B1FDD7B7AB30E9E3E4F3612BB@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://ksiealphonse5-oss.github.io/Service-BF-/
+
+<!DOCTYPE html><html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-9d184553-8bd6-4ccc-924e-42fa35466af2@mhtml.blink" /><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0f2147"><link rel="manifest" href="https://ksiealphonse5-oss.github.io/Service-BF-/manifest.webmanifest"><link rel="icon" href="https://ksiealphonse5-oss.github.io/Service-BF-/icon-192.png"><title>Services BF</title>
+</head>
+<body><header><h1>Services BF</h1><p>Connecter les compétences aux besoins.</p></header><nav id="nav"><a role="button" tabindex="0" class="on" data-a="tab" data-t="home">Accueil</a><a role="button" tabindex="0" class="" data-a="tab" data-t="find">Prestataires</a><a role="button" tabindex="0" class="" data-a="tab" data-t="req">Demandes</a><a role="button" tabindex="0" class="" data-a="tab" data-t="me">Profil</a><a role="button" tabindex="0" class="" data-a="tab" data-t="com">Communauté</a><a role="button" tabindex="0" class="" data-a="tab" data-t="help">Aide</a></nav><main><p id="msg" role="status"></p><div id="v"><div class="c"><b>Bienvenue</b><br>Services BF relie les personnes qui ont besoin d'un service aux étudiants et prestataires compétents. Les compétences déclarées ne sont pas des qualifications certifiées.</div><div class="c"><b>Domaines</b><br>Agriculture, Autres, Cartographie et SIG, Formation, Génie rural, Informatique<br><small>Innovation, dépannage, installation</small></div><button data-a="share">Partager Services BF</button><button class="s" data-a="inst">Installer l'application</button></div></main>
+
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1797891160174" name="I0_1797891160174" src="cid:frame-7F0B7A24177BFBF21EA75196FDBA3D65@mhtml.blink" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
+------MultipartBoundary--R2OOXyhMMfc1paLyD2cX6k6F4V0xF3t12smAICjdrW----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-9d184553-8bd6-4ccc-924e-42fa35466af2@mhtml.blink
+
+@charset "utf-8";
+
+:root { --n: #0f2147; --v: #00784a; --r: #c8102e; --j: #fcd116; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; font: 17px / 1.45 system-ui, sans-serif; background: rgb(246, 248, 251); color: var(--n); }
+
+header { background: var(--n); color: rgb(255, 255, 255); padding: 14px 16px; border-bottom: 5px solid; border-image: linear-gradient(90deg,var(--r) 33%,var(--j) 33% 66%,var(--v) 66%) 1; }
+
+h1 { margin: 0px; font-size: 1.5rem; }
+
+header p { margin: 0px; font-size: 0.85rem; }
+
+nav { display: flex; overflow-x: auto; background: rgb(255, 255, 255); border-bottom: 1px solid rgb(213, 219, 230); position: sticky; top: 0px; }
+
+nav a { flex: 0 0 auto; padding: 12px 14px; font-weight: 600; }
+
+nav a.on { border-bottom: 3px solid var(--v); color: var(--v); }
+
+main { max-width: 520px; margin: auto; padding: 14px; }
+
+.c { background: rgb(255, 255, 255); border: 1px solid rgb(213, 219, 230); border-radius: 10px; padding: 12px; margin: 10px 0px; }
+
+label { display: block; margin-top: 10px; font-weight: 600; }
+
+input, select, textarea { width: 100%; padding: 11px; font: inherit; border: 1px solid rgb(154, 165, 186); border-radius: 8px; }
+
+button { padding: 11px 14px; margin: 8px 6px 0px 0px; font-style: inherit; font-variant: inherit; font-stretch: inherit; font-size: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-weight: 700; border: 2px solid var(--v); border-radius: 8px; background: var(--v); color: rgb(255, 255, 255); }
+
+button.s { background: rgb(255, 255, 255); color: var(--v); }
+
+#msg { color: var(--r); font-weight: 600; min-height: 1.4em; }
+
+small { color: rgb(82, 96, 122); }
+
+.b { background: var(--j); padding: 12px; border-radius: 10px; }
+------MultipartBoundary--R2OOXyhMMfc1paLyD2cX6k6F4V0xF3t12smAICjdrW----
+Content-Type: text/html
+Content-ID: <frame-7F0B7A24177BFBF21EA75196FDBA3D65@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://service-bf-2.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyAweUlptaO67_98Pk-TJiuJT2Dw3iVA4Zk&appName=%5BDEFAULT%5D&v=10.12.2&eid=p&usegapi=1&jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.fr.NwStCmsbVJ4.O%2Fd%3D1%2Frs%3DAHpOoo_6HDxoiWLkgSC_FQfcFOPTefeGBg%2Fm%3D__features__#id=I0_1797891160174&_gfid=I0_1797891160174&parent=https%3A%2F%2Fksiealphonse5-oss.github.io&pfname=&rpctoken=44428317
+
+<!DOCTYPE html><html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+</head>
+<body marginwidth="0" marginheight="0">
+
+
+</body></html>
+------MultipartBoundary--R2OOXyhMMfc1paLyD2cX6k6F4V0xF3t12smAICjdrW------
